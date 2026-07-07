@@ -1,0 +1,22 @@
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# Environment Variables (sensitive keys)
+.env
+
+# Database and local caches
+.chroma/
+
+# IDE settings
+.vscode/
+.idea/
+.agents/
